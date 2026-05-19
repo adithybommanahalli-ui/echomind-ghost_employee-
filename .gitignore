@@ -1,0 +1,49 @@
+# Git ignore for EchoMind Root
+
+# Virtual environments
+.venv/
+backend/venv/
+backend/.venv/
+venv/
+ENV/
+env/
+
+# Python caching & build artifacts
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+**/*.pyd
+**/.pytest_cache/
+**/*.egg-info/
+**/build/
+**/dist/
+
+# Node/Next.js
+**/node_modules/
+**/.next/
+**/out/
+
+# IDE/Editor settings
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Sensitive files / environment variables
+.env
+.env*.local
+backend/.env
+frontend/.env*.local
+
+# Logs
+*.log
+backend/install_log.txt
+backend/git_push_result.txt
+backend/verify_results.txt
