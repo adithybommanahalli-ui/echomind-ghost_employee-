@@ -207,6 +207,7 @@ The frontend includes dedicated interfaces for:
 
 ```text
 .
+├── frontend/                    # Standalone Next.js dashboard
 ├── article.md                    # Project / technical article
 ├── backend/
 │   ├── app/
@@ -214,7 +215,6 @@ The frontend includes dedicated interfaces for:
 │   │   ├── employees/             # Employees frontend page
 │   │   ├── incidents/             # Incidents frontend page
 │   │   ├── memory/                # Memory / graph frontend page
-│   │   ├── analytics/             # Analytics UI
 │   │   ├── routes/                # FastAPI routes
 │   │   ├── services/              # Memory, LLM, routing and domain services
 │   │   ├── models/                # Data models
@@ -231,7 +231,7 @@ The frontend includes dedicated interfaces for:
 └── README.md                      # Project overview and setup
 ```
 
-> The `backend` directory currently contains both the Next.js frontend and FastAPI application code. This README keeps the architecture description high-level while the repository remains the source of truth for the exact implementation.
+> Both `frontend/` and `backend/` contain a Next.js app. The steps below use the copy in `backend/` alongside FastAPI.
 
 ## Requirements
 
@@ -343,7 +343,7 @@ GET http://localhost:8000/api/health
 
 ### 5. Start the Next.js frontend
 
-In another terminal:
+In a second terminal, start from the repository root. Use the bundled dashboard shown here, or substitute `cd frontend` to work on the standalone copy. Start only one dashboard at a time.
 
 ```bash
 cd backend
@@ -357,14 +357,11 @@ The Next.js development server will normally run on:
 http://localhost:3000
 ```
 
+The [bundled home page](backend/app/page.tsx) and [standalone home page](frontend/app/page.tsx) both import sample data. Check live API responses in [FastAPI’s interactive docs](http://localhost:8000/docs) when testing the database connection.
+
 ## Demo Login
 
-The repository's backend documentation currently provides these demo credentials:
-
-```text
-Email:    admin@echomind.ai
-Password: echomind2024
-```
+Use a development account created by the seed step. Keep test accounts and their login details local.
 
 For production use, replace demo credentials and configure proper authentication and secret management.
 
@@ -568,9 +565,7 @@ The repository includes an engineering article explaining the motivation and arc
 
 EchoMind is an active prototype focused on demonstrating how persistent organizational memory can be combined with LLMs, semantic retrieval, and model routing to support engineering teams during real operational problems.
 
-## Author
-
-**Aditya Basavaraj Bommanahalli**
+## Project links
 
 GitHub: [@adithybommanahalli-ui](https://github.com/adithybommanahalli-ui)
 
@@ -579,3 +574,7 @@ GitHub: [@adithybommanahalli-ui](https://github.com/adithybommanahalli-ui)
 <p align="center">
   Built to preserve organizational knowledge and make it retrievable when it matters.
 </p>
+
+## Author
+
+Aditya Basavaraj
