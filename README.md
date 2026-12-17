@@ -10,6 +10,12 @@
   <a href="https://github.com/adithybommanahalli-ui/echomind-ghost_employee-/issues">Issues</a>
 </p>
 
+## Illustrated walkthrough
+
+[![Trace an answer back to a past incident](docs/walkthrough.gif)](https://raw.githubusercontent.com/adithybommanahalli-ui/echomind-ghost_employee-/main/docs/walkthrough.mp4)
+
+[Download the 12-second video with sound (MP4)](https://raw.githubusercontent.com/adithybommanahalli-ui/echomind-ghost_employee-/main/docs/walkthrough.mp4)
+
 ## Overview
 
 **EchoMind** is an AI organizational memory platform designed to solve a common engineering problem: valuable operational knowledge exists somewhere, but becomes difficult to retrieve when the people who originally handled an incident are unavailable.
